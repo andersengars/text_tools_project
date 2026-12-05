@@ -1,0 +1,7 @@
+data/
+cleaned_data/
+samples/*.cha
+samples/*.txt
+.Rhistory
+.RData
+Exclude original transcripts, cleaned transcripts, and local sample data.
